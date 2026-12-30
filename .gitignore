@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / temp
+node_modules/
+*.log
+dist/
+.tmp/
+
+# Local projects and exports (keep the repo to the builder itself)
+project.json
+keepsake.html
+*.local.html
